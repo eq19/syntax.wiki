@@ -1,6 +1,6 @@
 # Prime Identity
 
-We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://eq19.com/)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
+We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://github.com/eq19)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
 {% include list.liquid all=true %}
 
@@ -8,7 +8,7 @@ This presentation was inspired by [theoretical works](https://github.com/eq19/eq
 
 ## Addition Zones
 
-Here we would like to recompile the way we take on getting the arithmetic expresion of an ***individual unit expression (identity)*** such as a taxicab number below.
+Here we would like to explain the way of said prime identity on getting the arithmetic expression of an ***individual unit identity*** such as a taxicab number below.
 
 ```note
 It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
@@ -178,7 +178,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 {{ site.github.latest_release.body }}
 ```
 
-[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/addition/)
+[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
@@ -188,5 +188,5 @@ Copyright © 2023-2024
 Reference:
 * [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
 * [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
-* [The Prime Hexagon](https://www.hexspin.com/)
+* [The Prime Hexagon](https://youtu.be/fQL4KRH3wUQ)
 * [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
