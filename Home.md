@@ -8,7 +8,7 @@ This presentation was inspired by [theoretical works](https://github.com/eq19/eq
 
 ## Addition Zones
 
-Here we would like to explain the way of said prime identity on getting the arithmetic expression of an ***individual unit identity*** such as a taxicab number below.
+Here we would like to explain the way of said prime identity on getting the [arithmetic expression](https://youtu.be/S9oPqBeSsZA) of an ***individual unit identity*** such as a taxicab number below.
 
 ```note
 It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
@@ -42,7 +42,7 @@ $True Prime Pairs:
  -----+-----+---------
 ```
 
-Thus in short this is all about the method that we called as the ***[19 vs 18 Scenario](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-%CE%B419-vs-18-scenario)*** of mapping [the quantum way](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-utilization-md) within a huge of [primes objects](https://github.com/eq19) (5 to 19) by [lexering](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-lexer-md) (11) the un[grammar](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-grammar-md)ed feed (7) and [parsering](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-parser-md) (13) across [syntax](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#file-syntax-md) (17). 
+Thus in short this is all about a method that we called as the ***[19 vs 18 Scenario](https://www.eq19.com/grammar/identition/#the-77-principles)*** of mapping [the quantum way](https://www.google.com/search?q=eQuantum) within a huge of [primes objects](https://github.com/eq19) (5 to 19) by [lexering](https://en.wikipedia.org/wiki/Lexer_generator) (11) the un[grammar](https://en.wikipedia.org/wiki/Grammar)ed feed (7) and [parsering](https://en.wikipedia.org/wiki/Comparison_of_parser_generators) (13) across [syntax](https://en.wikipedia.org/wiki/Syntax) (17). 
 
 ***Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)***
 
@@ -90,7 +90,7 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-The main background is that, as you may aware, the prime number theorem describes the ***asymptotic distribution*** of prime numbers which is still a major problem in mathematic. 
+The main background is that, as you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
 
 ## Multiplication Zones
 
@@ -152,7 +152,7 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 
 On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
 
-Or may be ***start again from the Euleur Function***.
+Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
 ## Identition Zones
 
