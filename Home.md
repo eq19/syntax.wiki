@@ -142,17 +142,21 @@ The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of
 
 [![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
 
-If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
+This interpretation is consistent with _[interpreting the strings](https://www.google.com/search?q=8+first-generation+fermion+particles%3B+8+first-generation+fermion+anti-particles)_ as World Lines of the Worlds of Many-Worlds Quantum Theory.
 
-```warning
-The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
+```note
+The 26-dimensional traceless subalgebra J3(O)o is arepresentation of the 26-dim Theory of Unoriented Closed Bosonic Strings produces a Bohm Quantum Theory with geometry of E6 / F4. The E6 of the can be represented in terms of:
+- ***3 copies of the 26-dimensional*** traceless subalgebra J3(O)o of the 27-dimensional J3(O) by using the of ***78-dimensional E6 over 52-dimensional F4*** and the structure of based on the 26-dimensional representation of.
+- In this view, Lie algebra D4-D5-E6-E7-E8 VoDou Physics model Jordan algebra fibration E6/F4 F4 as doubled J3(O)o F4 
+
+In order to reproduce the known spectrum of weakly coupled bosonic string theory, bosonic M theory will have to contain an additional field besides the ***27 dimensional gravitational field***, namely a three-form potential CFT. _([PhiloPhysics - pdf](https://github.com/eq19/maps/files/14258292/PhiloPhysics.pdf))_
 ```
 
-[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
+***6+6 + 6/\6 = 6+6 + 15 = 27-day month***
 
-On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+[![26 Dimensions of Bosonic String Theory](https://github.com/eq19/maps/assets/8466209/edb2a71a-9c95-4b61-9cd0-332e548220b4)](https://www.valdostamuseum.com/hamsmith/Rzeta.html)
 
-Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
+The areas of research, which involve about [30 research groups](https://en.wikipedia.org/wiki/Loop_quantum_gravity#cite_note-FOOTNOTERovelli2008-1) worldwide, share the basic physical assumptions and the mathematical description of quantum space.
 
 ## Identition Zones
 
@@ -170,17 +174,13 @@ The path plan assume that a symmetric distribution of prime numbers with equal a
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
-[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
-
-The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
+![fully-expanded-incl-matrices](https://github.com/eq19/maps/assets/8466209/97eb39af-a7ef-41a1-8e37-4dd1f577ff79)
 
 ```tip
 {{ site.github.latest_release.body }}
 ```
 
-[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
-
-Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
+So we need to reformulate Einstein's general relativity in a language closer to that of the rest of fundamental physics, specifically [Yang–Mills theory](https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_theory).
 
 **[eQuantum Project](https://github.com/eq19)**   
 Copyright © 2023-2024
