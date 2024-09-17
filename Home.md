@@ -174,11 +174,15 @@ The path plan assume that a symmetric distribution of prime numbers with equal a
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
-![fully-expanded-incl-matrices](https://github.com/eq19/maps/assets/8466209/97eb39af-a7ef-41a1-8e37-4dd1f577ff79)
+[![Parallel Universes](https://github.com/eq19/maps/assets/8466209/b0940e73-2b08-4cf5-83fc-fc3a49248ddc)](https://www.eq19.com/identition/#parallel-universes)
+
+Using these algorithms, the _[inflation structure](https://www.mdpi.com/2073-8994/15/9/1701)_ of radial null geodesics spacetime for propagating light cone in primordial universe could be tabulated as below.
 
 ```tip
 {{ site.github.latest_release.body }}
 ```
+
+![fully-expanded-incl-matrices](https://github.com/eq19/maps/assets/8466209/97eb39af-a7ef-41a1-8e37-4dd1f577ff79)
 
 So we need to reformulate Einstein's general relativity in a language closer to that of the rest of fundamental physics, specifically [Yang–Mills theory](https://en.wikipedia.org/wiki/Yang%E2%80%93Mills_theory).
 
