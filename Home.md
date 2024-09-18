@@ -122,15 +122,15 @@ Moreover in it was verified numerically, in a rigorous way using interval arithm
 We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
 ```
 
-[![functional equation](https://user-images.githubusercontent.com/8466209/219715694-751fe538-378d-4f58-ae82-ac9e6823ad65.png)](https://arxiv.org/pdf/2004.09765.pdf)
-
-Schematic representation of fermions and bosons in SU(5) GUT showing 5 + 10 split in the multiplets. Neutral bosons (photon, Z-boson, and neutral gluons) are not shown but occupy the diagonal entries of the matrix in complex superpositions.
-
 [![SO(10)](https://github.com/eq19/maps/assets/8466209/b1d3bccd-a423-4ebb-a397-e973b2cc8e6e)
 ](https://en.wikipedia.org/wiki/Grand_Unified_Theory)
 
 [![SU(5)_representation_of_fermions](https://github.com/eq19/maps/assets/8466209/2b1aa8f5-0028-4549-a091-eee291ed4890)
 ](https://en.wikipedia.org/wiki/Grand_Unified_Theory)
+
+Schematic representation of fermions and bosons in SU(5) GUT showing 5 + 10 split in the multiplets. Neutral bosons (photon, Z-boson, and neutral gluons) are not shown but occupy the diagonal entries of the matrix in complex superpositions.
+
+[![0](https://github.com/eq19/maps/assets/8466209/e84da25f-c03c-4116-8278-b4ea7ea503e4)](https://nige.wordpress.com/2010/05/07/category-morphisms-for-quantum-gravity-masses-and-draft-material-for-new-paper/)
 
 This interpretation is consistent with _[interpreting the strings](https://www.google.com/search?q=8+first-generation+fermion+particles%3B+8+first-generation+fermion+anti-particles)_ as World Lines of the Worlds of Many-Worlds Quantum Theory.
 
