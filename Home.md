@@ -116,21 +116,13 @@ A. E. Ingham says it this way: Considerable importance was attached formerly to 
 
 [![howmany primes](https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png)](https://primes.utm.edu/howmany.html#pnt)
 
-Moreover in it was verified numerically, in a rigorous way using interval arithmetic, that _[The Riemann hypothesis is true up to 3 · 10^12](https://arxiv.org/pdf/2004.09765.pdf)_. That is, all zeroes β+iγ of the Riemann zeta-function with 0<γ≤3⋅1012 have β=1/2.
-
-```danger
-We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
-```
+Schematic representation of fermions and bosons in SU(5) GUT showing 5 + 10 split in the multiplets. Neutral bosons (photon, Z-boson, and neutral gluons) are not shown but occupy the diagonal entries of the matrix in complex superpositions.
 
 [![SO(10)](https://github.com/eq19/maps/assets/8466209/b1d3bccd-a423-4ebb-a397-e973b2cc8e6e)
 ](https://en.wikipedia.org/wiki/Grand_Unified_Theory)
 
 [![SU(5)_representation_of_fermions](https://github.com/eq19/maps/assets/8466209/2b1aa8f5-0028-4549-a091-eee291ed4890)
 ](https://en.wikipedia.org/wiki/Grand_Unified_Theory)
-
-Schematic representation of fermions and bosons in SU(5) GUT showing 5 + 10 split in the multiplets. Neutral bosons (photon, Z-boson, and neutral gluons) are not shown but occupy the diagonal entries of the matrix in complex superpositions.
-
-[![0](https://github.com/eq19/maps/assets/8466209/e84da25f-c03c-4116-8278-b4ea7ea503e4)](https://nige.wordpress.com/2010/05/07/category-morphisms-for-quantum-gravity-masses-and-draft-material-for-new-paper/)
 
 This interpretation is consistent with _[interpreting the strings](https://www.google.com/search?q=8+first-generation+fermion+particles%3B+8+first-generation+fermion+anti-particles)_ as World Lines of the Worlds of Many-Worlds Quantum Theory.
 
