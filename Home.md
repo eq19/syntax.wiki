@@ -1,4 +1,6 @@
-{% include list.liquid all=true %}
+```tip
+{{ site.github.latest_release.body }}
+```
 
 ## The Position Pairs
 
